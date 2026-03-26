@@ -1,0 +1,8 @@
+<!-- Similar structure, display result.grossSalary, esiEmployee etc. in a responsive table -->
+<div class="table-responsive">
+<table class="table">
+    <tr><th>Gross Salary</th><td th:text="'₹' + ${#numbers.formatDecimal(result.grossSalary, 1, 2)}"></td></tr>
+    <!-- Add rows for ESI Employee, ESI Employer, PF Employee, PF Employer, Totals -->
+</table>
+</div>
+<a href="/" class="btn btn-primary">New Calculation</a>
